@@ -1,0 +1,28 @@
+DEBUG    | 2025-09-29 22:21:52 | test_experiment | debug:103 | This is a debug message
+[32mINFO[0m | 2025-09-29 22:21:52 | test_experiment | info:99 | This is an info message
+[33mWARNING[0m | 2025-09-29 22:21:52 | test_experiment | warning:107 | This is a warning message
+[31mERROR[0m | 2025-09-29 22:21:52 | test_experiment | error:111 | This is an error message
+[32mINFO[0m | 2025-09-29 22:21:52 | test_experiment | info:99 | [TRAIN] Step 0 | loss: 0.5000 | accuracy: 0.7000 | f1_score: 0.6500
+[32mINFO[0m | 2025-09-29 22:21:52 | test_experiment | info:99 | [TRAIN] Step 1 | loss: 0.4500 | accuracy: 0.7500 | f1_score: 0.7100
+[32mINFO[0m | 2025-09-29 22:21:52 | test_experiment | info:99 | [TRAIN] Step 2 | loss: 0.4000 | accuracy: 0.8000 | f1_score: 0.7700
+[32mINFO[0m | 2025-09-29 22:21:52 | test_experiment | info:99 | [TRAIN] Step 3 | loss: 0.3500 | accuracy: 0.8500 | f1_score: 0.8300
+[32mINFO[0m | 2025-09-29 22:21:52 | test_experiment | info:99 | [TRAIN] Step 4 | loss: 0.3000 | accuracy: 0.9000 | f1_score: 0.8900
+[32mINFO[0m | 2025-09-29 22:21:52 | test_experiment | info:99 | ================================================================================
+[32mINFO[0m | 2025-09-29 22:21:52 | test_experiment | info:99 | HYPERPARAMETERS
+[32mINFO[0m | 2025-09-29 22:21:52 | test_experiment | info:99 | ================================================================================
+[32mINFO[0m | 2025-09-29 22:21:52 | test_experiment | info:99 | model:
+[32mINFO[0m | 2025-09-29 22:21:52 | test_experiment | info:99 |   encoder: distilbert
+[32mINFO[0m | 2025-09-29 22:21:52 | test_experiment | info:99 |   hidden_dim: 768
+[32mINFO[0m | 2025-09-29 22:21:52 | test_experiment | info:99 | training:
+[32mINFO[0m | 2025-09-29 22:21:52 | test_experiment | info:99 |   lr: 2e-05
+[32mINFO[0m | 2025-09-29 22:21:52 | test_experiment | info:99 |   epochs: 10
+[32mINFO[0m | 2025-09-29 22:21:52 | test_experiment | info:99 | ================================================================================
+[32mINFO[0m | 2025-09-29 22:21:52 | test_experiment | info:99 | ================================================================================
+[32mINFO[0m | 2025-09-29 22:21:52 | test_experiment | info:99 | DATASET STATISTICS
+[32mINFO[0m | 2025-09-29 22:21:52 | test_experiment | info:99 | ================================================================================
+[32mINFO[0m | 2025-09-29 22:21:52 | test_experiment | info:99 | train_samples: 1000
+[32mINFO[0m | 2025-09-29 22:21:52 | test_experiment | info:99 | val_samples: 200
+[32mINFO[0m | 2025-09-29 22:21:52 | test_experiment | info:99 | test_samples: 200
+[32mINFO[0m | 2025-09-29 22:21:52 | test_experiment | info:99 | num_classes: 3
+[32mINFO[0m | 2025-09-29 22:21:52 | test_experiment | info:99 | ================================================================================
+[32mINFO[0m | 2025-09-29 22:21:52 | test_experiment | info:99 | Logger test completed!

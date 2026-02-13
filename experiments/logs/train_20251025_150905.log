@@ -1,0 +1,15 @@
+[32mINFO[0m | 2025-10-25 15:09:05 | exp_004_sets_with_att_dpo | info:99 | ================================================================================
+[32mINFO[0m | 2025-10-25 15:09:05 | exp_004_sets_with_att_dpo | info:99 | HYPERPARAMETERS
+[32mINFO[0m | 2025-10-25 15:09:05 | exp_004_sets_with_att_dpo | info:99 | ================================================================================
+[32mINFO[0m | 2025-10-25 15:09:05 | exp_004_sets_with_att_dpo | info:99 | data: DataConfig(data_path='data/labeled_data.csv', text_column='tweet', label_column='label', num_classes=3, class_names=['hate', 'offensive', 'neutral'], set_size=5, min_set_size=2, train_ratio=0.8, val_ratio=0.1, test_ratio=0.1, random_seed=42, class_distribution=None, label_mapping=None, reverse_label_mapping=None)
+[32mINFO[0m | 2025-10-25 15:09:05 | exp_004_sets_with_att_dpo | info:99 | model: ModelConfig(encoder_name='distilbert-base-uncased', pooling_type='attention', classifier_hidden_dim=256, classifier_dropout=0.3, freeze_encoder=False, max_length=128, use_equivariant=False, equivariant_type='none', equivariant_layers=1, equivariant_hidden=256, equivariant_heads=4, equivariant_dropout=0.1)
+[32mINFO[0m | 2025-10-25 15:09:05 | exp_004_sets_with_att_dpo | info:99 | loss: LossConfig(lambda_ce=1.0, lambda_tweet_dpo=0.1, lambda_set_dpo=0.5, dpo_temperature=0.1, dpo_margin=0.0)
+[32mINFO[0m | 2025-10-25 15:09:05 | exp_004_sets_with_att_dpo | info:99 | training: TrainingConfig(learning_rate=2e-05, encoder_learning_rate=1e-05, weight_decay=0.01, num_epochs=10, batch_size=8, mixed_precision=True, max_grad_norm=1.0, scheduler_type='linear', warmup_steps=0, device='cuda')
+[32mINFO[0m | 2025-10-25 15:09:05 | exp_004_sets_with_att_dpo | info:99 | logging: LoggingConfig(log_dir='experiments/logs', checkpoint_dir='experiments/checkpoints', experiment_name='exp_004_sets_with_att_dpo', log_every_n_steps=50, exp_dir='experiments/runs')
+[32mINFO[0m | 2025-10-25 15:09:05 | exp_004_sets_with_att_dpo | info:99 | ================================================================================
+[32mINFO[0m | 2025-10-25 15:09:05 | exp_004_sets_with_att_dpo | info:99 | Configuration loaded
+[32mINFO[0m | 2025-10-25 15:09:05 | exp_004_sets_with_att_dpo | info:99 | Using device: cuda
+[32mINFO[0m | 2025-10-25 15:09:05 | exp_004_sets_with_att_dpo | info:99 | 
+============================================================
+[32mINFO[0m | 2025-10-25 15:09:05 | exp_004_sets_with_att_dpo | info:99 | PREPARING DATA
+[32mINFO[0m | 2025-10-25 15:09:05 | exp_004_sets_with_att_dpo | info:99 | ============================================================

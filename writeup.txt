@@ -1,0 +1,60 @@
+Experiment 5 – DeepSets + Mean Pooling:
+Adds a lightweight DeepSets-style permutation-equivariant layer before pooling.
+Each tweet embedding is refined using information from all tweets in its set, then mean-pooled.
+Goal: make set representations more context-aware and improve hate-recall without adding many parameters.
+
+Experiment 6 – DeepSets + Attention Pooling:
+Same equivariant refinement as Exp 5, but replaces mean pooling with attention pooling, letting the model learn which tweets within a set matter most.
+Goal: combine context-aware embeddings with adaptive aggregation to further boost minority-class performance.
+
+Experiment 7 – Attention-Equivariant + Mean Pooling:
+Replaces the DeepSets block with a self-attention–based equivariant layer (Set Transformer-style) so tweets can directly attend to each other before mean pooling.
+Goal: capture richer pairwise relations within sets and model subtle intra-set dependencies.
+
+
+8 pages NEURIPS
+
+
+0. Abstract
+1. Introduction
+2. Related Work
+    Set based Learning
+    Contrast 
+    DPO
+    Hate Speech
+
+3. Problem Formulation 
+    Mathematical Formulation
+    Dataset Description
+
+4. Methods
+    4.1 Set construction - Similarity
+    4.2 Model Architecture
+        Encoder
+        Classifier
+        MLP
+    4.3 Loss Functions
+        all diff losses
+
+5. Experiments
+    5.1 Experimental Setup
+    5.2 Results
+    5.3 Discussion
+
+6. Future Work
+    
+
+References
+    
+
+
+Page 4:
+
+Page 5:
+
+Page 6:
+
+Page 7:
+
+Page 8:
+
